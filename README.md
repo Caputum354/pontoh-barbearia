@@ -68,7 +68,7 @@ Na tela do Pix o cliente vê o **QR Code** e o botão **"Copiar código Pix (cop
 
 ### 🛡️ Segurança e privacidade
 
-- O navegador do cliente **nunca fala com o painel**. Tudo passa pelo servidor do site, autenticado com uma chave compartilhada (`INTEGRATION_KEY`), que nunca chega ao navegador.
+- O navegador do cliente **nunca fala com o painel**. Tudo passa pelo servidor do site, autenticado com uma chave compartilhada (`KEY`), que nunca chega ao navegador.
 - Há proteção contra robôs no agendamento: um campo escondido que só robôs preenchem. Além disso, o painel limita as tentativas de agendamento por IP.
 - As fotos de produtos e do banner passam por rotas do próprio site (`/api/produto/[id]`, `/api/banner/[id]`). O painel só entrega fotos que estão marcadas para aparecer no site.
 - O site não tem nenhum link para o painel. A equipe acessa o painel pelo endereço dele.
