@@ -143,7 +143,7 @@ npm run dev                  # http://localhost:3000
 | Variável | O que é |
 | --- | --- |
 | `PANEL_API_URL` | Endereço do painel, sem barra no final |
-| `INTEGRATION_KEY` | Chave compartilhada com o painel (mesmo valor nos dois projetos) |
+| `KEY` | Chave compartilhada com o painel (mesmo valor nos dois projetos) |
 
 Sem essas variáveis o site funciona em modo vitrine: mostra os dados de reserva de `src/lib/site.ts`, mas o agendamento online fica indisponível.
 
